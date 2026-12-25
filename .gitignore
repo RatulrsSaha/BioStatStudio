@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# saved projects and exports
+*.biostat
+*.zip
+build/
+dist/
+
+# working notes and scratch, not part of the program
+CLAUDE.md
+PROMPT.txt
+NEXT-FEATURES.md
+UPDATE.txt
+Claude outputs/
+
+# your own laboratory files - never publish these
+samples/
+*.prism
+*.pzfx
+*.xlsx
+*.csv
+
+# replaced by codepane.py
+biostat/console.py
